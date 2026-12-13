@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:14:44Z",
+  "generated_at": "2026-12-13T13:12:26Z",
   "month": "2026-12",
   "supadata": {
     "plan": "Free (100/mo)",
@@ -7,14 +7,14 @@
     "max": 100,
     "ledger_used": 10.0,
     "live": true,
-    "burn_per_day": 0.73,
-    "projected_month": 22.5,
-    "days_until_empty": 125.2
+    "burn_per_day": 0.72,
+    "projected_month": 22.2,
+    "days_until_empty": 126.9
   },
   "youtube": {
-    "today_units": 1068,
+    "today_units": 2132,
     "daily_quota": 10000,
-    "month_units": 27419,
+    "month_units": 28483,
     "resets": "매일 태평양시 자정 (한국시간 오후 4~5시)"
   },
   "llm": [
@@ -31,8 +31,7 @@
   "daily": [
     {
       "date": "2026-11-12",
-      "youtube": 1005.0,
-      "gemini": 778.0
+      "youtube": 71.0
     },
     {
       "date": "2026-11-13",
@@ -193,8 +192,8 @@
     },
     {
       "date": "2026-12-13",
-      "youtube": 1068.0
+      "youtube": 2132.0
     }
   ],
-  "videos_this_month": 3817
+  "videos_this_month": 3861
 }
