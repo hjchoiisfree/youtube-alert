@@ -100168,3 +100168,673 @@
 {"ts": "2026-12-16T13:13:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "49804364801", "video": "kjfr_kSQeIs"}
 {"ts": "2026-12-16T13:13:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "49804364801", "video": "T5ST-Sx8KcQ"}
 {"ts": "2026-12-16T13:13:13Z", "provider": "gemini", "action": "call:관점_종합", "units": 3266, "unit": "token", "run": "49804364801", "model": "gemini-3.1-flash-lite", "in_tokens": 2536, "out_tokens": 730}
+{"ts": "2026-12-17T09:12:18Z", "provider": "youtube", "action": "search.list", "units": 100, "unit": "quota", "run": "50017895463", "note": "이선엽:date"}
+{"ts": "2026-12-17T09:12:18Z", "provider": "youtube", "action": "search.list", "units": 100, "unit": "quota", "run": "50017895463", "note": "이선엽:relevance"}
+{"ts": "2026-12-17T09:12:18Z", "provider": "youtube", "action": "search.list", "units": 100, "unit": "quota", "run": "50017895463", "note": "이선엽:relevance"}
+{"ts": "2026-12-17T09:12:19Z", "provider": "youtube", "action": "search.list", "units": 100, "unit": "quota", "run": "50017895463", "note": "AFW파트너스:date"}
+{"ts": "2026-12-17T09:12:19Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:19Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:20Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:23Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:23Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:23Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:23Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:24Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:24Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:25Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:26Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:26Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:27Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:27Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:27Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:28Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:30Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:31Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:32Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:32Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:34Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:35Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:35Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:35Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:35Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:36Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:36Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:37Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:37Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:37Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:38Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:38Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:38Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:38Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:38Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:39Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:40Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:40Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:41Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:42Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:42Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:42Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:43Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:44Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:44Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:45Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:45Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:45Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:46Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:46Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:46Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:47Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:47Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:48Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:49Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:49Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:53Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:53Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:53Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:53Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:53Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:54Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:55Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:56Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:56Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:57Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:58Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:59Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:12:59Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:00Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:00Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:01Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:02Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:03Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:04Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:04Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:04Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:05Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:05Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:06Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:06Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:06Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:07Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:07Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:07Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:08Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:08Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:08Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:08Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:08Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:08Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:12Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:12Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:12Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:13Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:13Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:14Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:14Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:14Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:15Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:15Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:15Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:19Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:19Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:19Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:19Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:20Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:20Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:20Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:20Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:21Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:22Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:22Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:23Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:23Z", "provider": "youtube", "action": "playlistItems.list", "units": 1, "unit": "quota", "run": "50017895463"}
+{"ts": "2026-12-17T09:13:24Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Fqs7qN_3ShQ"}
+{"ts": "2026-12-17T09:13:24Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "vbMpus11mrU"}
+{"ts": "2026-12-17T09:13:25Z", "provider": "gemini", "action": "call:출연검증", "units": 1129, "unit": "token", "run": "50017895463", "model": "gemini-3.1-flash-lite", "in_tokens": 1128, "out_tokens": 1}
+{"ts": "2026-12-17T09:13:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "vbMpus11mrU"}
+{"ts": "2026-12-17T09:13:30Z", "provider": "supadata", "action": "transcript", "units": 1.0, "unit": "credit", "run": "50017895463", "video": "vbMpus11mrU", "mode": "auto", "status": 200}
+{"ts": "2026-12-17T09:13:35Z", "provider": "gemini", "action": "call:요약", "units": 9572, "unit": "token", "run": "50017895463", "model": "gemini-3.1-flash-lite", "in_tokens": 9050, "out_tokens": 522}
+{"ts": "2026-12-17T09:13:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "7yDys_bu10E"}
+{"ts": "2026-12-17T09:13:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "b2TEQh6SSgo"}
+{"ts": "2026-12-17T09:13:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Aekm8bdhisQ"}
+{"ts": "2026-12-17T09:13:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "w91Pq3tROuA"}
+{"ts": "2026-12-17T09:13:42Z", "provider": "gemini", "action": "call:출연검증", "units": 752, "unit": "token", "run": "50017895463", "model": "gemini-3.1-flash-lite", "in_tokens": 751, "out_tokens": 1}
+{"ts": "2026-12-17T09:13:42Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Y5zp-JnZzyA"}
+{"ts": "2026-12-17T09:13:42Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "gztmJmorqx8"}
+{"ts": "2026-12-17T09:13:42Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Dl6qg5z_DlI"}
+{"ts": "2026-12-17T09:13:42Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "_IBD7-lISoQ"}
+{"ts": "2026-12-17T09:13:43Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Az0Chs3BXXY"}
+{"ts": "2026-12-17T09:13:43Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "lXcTVp98-Nk"}
+{"ts": "2026-12-17T09:13:43Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "bZXcRapZfjU"}
+{"ts": "2026-12-17T09:13:43Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "L_JY0YWNjrU"}
+{"ts": "2026-12-17T09:13:51Z", "provider": "supadata", "action": "transcript", "units": 1.0, "unit": "credit", "run": "50017895463", "video": "L_JY0YWNjrU", "mode": "auto", "status": 200}
+{"ts": "2026-12-17T09:13:55Z", "provider": "gemini", "action": "call:요약", "units": 11636, "unit": "token", "run": "50017895463", "model": "gemini-3.1-flash-lite", "in_tokens": 10821, "out_tokens": 815}
+{"ts": "2026-12-17T09:13:56Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "2NsoPpaHKeE"}
+{"ts": "2026-12-17T09:13:56Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "AHhWZSzjPIU"}
+{"ts": "2026-12-17T09:13:56Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "N4wlQQxSlvc"}
+{"ts": "2026-12-17T09:13:56Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "FwKzaOfpXmM"}
+{"ts": "2026-12-17T09:13:56Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Am37-ShGWkU"}
+{"ts": "2026-12-17T09:13:56Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Iqfv_P9pGcM"}
+{"ts": "2026-12-17T09:13:56Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "hpsTpeUFzYc"}
+{"ts": "2026-12-17T09:13:56Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "RzYvaHlLRoc"}
+{"ts": "2026-12-17T09:13:56Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "l_MMbU60fa8"}
+{"ts": "2026-12-17T09:13:56Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "0H5yZGb12I0"}
+{"ts": "2026-12-17T09:13:56Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "eKRyL-n6oDc"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "U_Fp5bunk0U"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "M3eLQojrbgg"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "UZ727ot3NwE"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "9pKeMftnrzU"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Rriak5m1Jok"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "XkwFslHJA38"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Y7VaqCj2BKE"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "f1zwdwI7le8"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "fzk5W0jlvdg"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "B69XdW-F23A"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "uw3GgCgtpys"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "InRfwomTlMI"}
+{"ts": "2026-12-17T09:13:57Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ZmOBgFZRDnI"}
+{"ts": "2026-12-17T09:13:58Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "hKo-RpEctOQ"}
+{"ts": "2026-12-17T09:13:58Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "rC5tSU2qDs4"}
+{"ts": "2026-12-17T09:13:58Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "zZfRDsO88Gc"}
+{"ts": "2026-12-17T09:13:58Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "SYDSgN__fJ0"}
+{"ts": "2026-12-17T09:13:58Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "3r0ieXGRV_k"}
+{"ts": "2026-12-17T09:13:58Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "mZAkre5q3g0"}
+{"ts": "2026-12-17T09:13:58Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "xbE36ZxAuvo"}
+{"ts": "2026-12-17T09:13:58Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "A-iXnpbZPMM"}
+{"ts": "2026-12-17T09:13:58Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "htp-15zfFD8"}
+{"ts": "2026-12-17T09:13:58Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "_Osw_ClT9Mc"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "rLFY36EIIXY"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "C7VqpvTzkWY"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "BKW3cvQ2jgQ"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "NkPcF2JKYOg"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "YuOmIODSF2I"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Po8g-O_E28A"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "BvhQmHdlpXs"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "srsiZPCIKiA"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "cRTU8wOuxqM"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "rQGH5b3ToJQ"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "9bqtkXW0s1Q"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "tR-t3iYd9GU"}
+{"ts": "2026-12-17T09:13:59Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "SrOpCukdFMQ"}
+{"ts": "2026-12-17T09:14:00Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "bG3GTomezLI"}
+{"ts": "2026-12-17T09:14:00Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "jrp2pRNfluA"}
+{"ts": "2026-12-17T09:14:00Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "t6cRacUyzqs"}
+{"ts": "2026-12-17T09:14:00Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "LhaiSd6KL-E"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "eFPwK8JTLfI"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "q97iMZXnESI"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "lalzrA8-QpU"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "PLKA2T2eVyE"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "tU04JlHr46A"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "axCrekj5oTM"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "9AOAR8mFe40"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "QzM5JERPZAs"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "nLeLqVOIWe0"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "mbGDnPyvqPU"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "EfrzbGpXL7g"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "qU8Kp0bcN9Y"}
+{"ts": "2026-12-17T09:14:01Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "c3LmkmQUcCc"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "sjt42zOsV_I"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "XxC8awDagmA"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "zihX9Uj7yDU"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "7lYR7K1GSw0"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "chDzTmEywX8"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "nd2dah0ImRw"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "qBZGYtUzB_c"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "muMfIMNFqjw"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "7CVPyiXARvI"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "cOGyej6DUvM"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "q9S_iN9-POE"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "_JhHxGZNH4g"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Ex1oAlrq0jM"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "eREvcdwbe_c"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "5ADK2OWhapY"}
+{"ts": "2026-12-17T09:14:02Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Wsqtchce4Gg"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "rRYZqtK0dgM"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "IXZrMYPPmf4"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "PvTCGH1YuC8"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "0rVL1XjMic0"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "k-_bEiDuSuc"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "6UAKeDoKG_8"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "4PHe86fPAOc"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "zTnQ1ENdI50"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "DcVPQZVTT4Q"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "tqwlTLE4c30"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "cK5awW_bAiY"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "wsGlKmFQC2U"}
+{"ts": "2026-12-17T09:14:03Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "VoIA11U93GE"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "PRKZsLNISso"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "4uXf8XSfjtc"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "WPa4E46xzCo"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "mkz5Zq3x9xc"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "D4oNENcEbAw"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "9Tgb5tnzXuI"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "65X70p9Xi7I"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "M2Fe4mpn0V0"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "5mwAaRArm40"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "jn3-6_cIMf0"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "qF220tUry3k"}
+{"ts": "2026-12-17T09:14:04Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "FS0Wyc8dd8A"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "yMaSL0rdN-g"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "1hkhFH91ebQ"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "alUC12oTeKM"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ejPWwvjZ7GE"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "E_SUDqZ2fE8"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "G4Nzwc53TaY"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "JLM2qkZHVCk"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "L3B9AxE6DUU"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "2qKhyu1r4jE"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "1JtsoPi2MOQ"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "sMjnybUKUtY"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "B5R9be2w7s0"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "cUsfOoSrVOs"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "0QDJi6-jhoI"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "YuElt-FOaKI"}
+{"ts": "2026-12-17T09:14:05Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "02wFkyD1G1c"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "BAFhI_ZT5P0"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "2qsVq9A-u4g"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "BwLEr9ANyDQ"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "_RFwOvkN99Q"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "6p8yXw86EbI"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "uBhVrE10U94"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "K_4TmxOYsMs"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "7Q1do4wsHhw"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "TJyO44rYQZY"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "VWDEcwAiVdo"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "aUzX5ijXmwA"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "FBaC2gXRvZE"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "nnM1FQNbX8w"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "s31FHSSNya0"}
+{"ts": "2026-12-17T09:14:06Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "p1wRtDuqRek"}
+{"ts": "2026-12-17T09:14:07Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "C7T21_F7Tsk"}
+{"ts": "2026-12-17T09:14:07Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "y0z5dNexBJc"}
+{"ts": "2026-12-17T09:14:07Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "9FU3KzwdBqk"}
+{"ts": "2026-12-17T09:14:07Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "qc_GI7SdcKM"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "_raeOR77bTE"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "rat6yLN8gZ0"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "YJ_M970UieA"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "w4Jsvnxf5GU"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "rrI5vz6CHaw"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "4oD1slhX1Rc"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Nk7tbsJF82o"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "_pfvmsMuLhg"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "IsN_0KEAwF8"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "vVJ9NkO25ek"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Jl-kUc_E1eM"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "WgqeFkk-q5Q"}
+{"ts": "2026-12-17T09:14:08Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "4KWKLhrogOM"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "GbicfuAOiHw"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "NsQor9kBr3Y"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "T24xV4_Ym78"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "HXs0EuCwJ04"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "xS09sT2RdZ8"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "k4oSEWPmreM"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "cUjpCEBaz5A"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "LtDtdQ0jXcA"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "RbGzRcAR3eY"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "h8uOLGZWTv4"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "W6oPoNsdaVg"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "8CH2nN97c14"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "cGT1YhZLzyw"}
+{"ts": "2026-12-17T09:14:09Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "N7XXP3QCkjg"}
+{"ts": "2026-12-17T09:14:10Z", "provider": "gemini", "action": "call:출연검증", "units": 776, "unit": "token", "run": "50017895463", "model": "gemini-3.1-flash-lite", "in_tokens": 775, "out_tokens": 1}
+{"ts": "2026-12-17T09:14:10Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "N7XXP3QCkjg"}
+{"ts": "2026-12-17T09:14:13Z", "provider": "supadata", "action": "transcript", "units": 0.0, "unit": "credit", "run": "50017895463", "video": "N7XXP3QCkjg", "mode": "auto", "status": 400, "header_missing": true}
+{"ts": "2026-12-17T09:14:14Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "xUxoHSeRtj0"}
+{"ts": "2026-12-17T09:14:14Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "EGRt6ezK9hU"}
+{"ts": "2026-12-17T09:14:14Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "RWiIty0-UrM"}
+{"ts": "2026-12-17T09:14:14Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "6wyM5gNBRbY"}
+{"ts": "2026-12-17T09:14:14Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "utK5TxOvTBk"}
+{"ts": "2026-12-17T09:14:14Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "joltOP4X-sw"}
+{"ts": "2026-12-17T09:14:14Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "V0pdqGyygWc"}
+{"ts": "2026-12-17T09:14:14Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "XyTiGwLxUZk"}
+{"ts": "2026-12-17T09:14:14Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "H8QDt_FnN1s"}
+{"ts": "2026-12-17T09:14:14Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "JlS22VUzK68"}
+{"ts": "2026-12-17T09:14:15Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "UgJjuN4vPYA"}
+{"ts": "2026-12-17T09:14:15Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "tNze84rbycc"}
+{"ts": "2026-12-17T09:14:15Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "LnweNNMpxe4"}
+{"ts": "2026-12-17T09:14:15Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "aJ3lIddxb8s"}
+{"ts": "2026-12-17T09:14:15Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "jFfyg4eiqjA"}
+{"ts": "2026-12-17T09:14:19Z", "provider": "supadata", "action": "transcript", "units": 1.0, "unit": "credit", "run": "50017895463", "video": "jFfyg4eiqjA", "mode": "auto", "status": 200}
+{"ts": "2026-12-17T09:14:22Z", "provider": "gemini", "action": "call:요약", "units": 11589, "unit": "token", "run": "50017895463", "model": "gemini-3.1-flash-lite", "in_tokens": 10830, "out_tokens": 759}
+{"ts": "2026-12-17T09:14:24Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "s3FX9DtkNs0"}
+{"ts": "2026-12-17T09:14:24Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "EZSxc1beOB0"}
+{"ts": "2026-12-17T09:14:24Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "xOafqknQEGI"}
+{"ts": "2026-12-17T09:14:24Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "jAybgtx2Nqs"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "vXxa75zL9ik"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "-9LdRQkykL4"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "vNE57lZOdI4"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "wjZov75XQBg"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "WkLwRx8iqfM"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "m8KHWvK5Qs4"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "aD9fe8tw5OM"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "hqQhmY2JjAA"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "3WJSHc8bVBQ"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "wDbQ7xZ-Nxs"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "OxYj44oyuZw"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "CX_xoqcHvjQ"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Nt2fJwOrKBY"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Zgz_CL2LyXQ"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ofoz03F4EZM"}
+{"ts": "2026-12-17T09:14:25Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "QmBu_Q9euX8"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "4QsNW79-6wQ"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "gNp13rOD1z0"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "enElxHVaGa0"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "QS2ud4TKoJI"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "VII3D7N__-M"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "nN33BUl6vh4"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "iUrQGikPRk8"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "PgxUzGrE0xg"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "VwlLMlMv-W4"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "s0_MBCISWvQ"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ZmigZMSYfJg"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Orf-8Xqobtg"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "8gKrhy96wac"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "_svSPVDyqrU"}
+{"ts": "2026-12-17T09:14:26Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "IzyVz0ML8NY"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "v4PCmAFWr80"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Cdy7go5mQew"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "8Y9GwQlqkk0"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "B_n_AFdc7Fk"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ubwEBSlnJkw"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "pVyO-E1nAWA"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "qOx7gEeeYdM"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "st5l60eohZo"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "MG7DEb3oHjA"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Xk86SBqPRZQ"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ItjkrnjeeGQ"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Wk7j3JbwwbA"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "PdqnguQM6Gw"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "q9jHah3AKEU"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "qYZl60xpLYo"}
+{"ts": "2026-12-17T09:14:27Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "aNUnpp39ZaU"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Jfjf-cAF_Fk"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "gxVmQBEdUIY"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "EVGdzb5oxNM"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "wWhKTWFjBXs"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "FWusv-7CVcQ"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "N5RhGiT22l4"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "NDHJSVS8qrY"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "081n1oO-mOM"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "gSpNOuMNvZU"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "OSP132WO0FM"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "CWgu7pK3MEc"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "c-BkQOE9gpc"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "kVFaniTY078"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Luquiblue44"}
+{"ts": "2026-12-17T09:14:28Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "8B-LrzX9SjI"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "aWTObRUeRLU"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "rGiLsohiIeE"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "1x4Qb41PUmg"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "uWCTUYu8gAA"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "QeXbsMTzAfc"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "b9WZkhe6O-Q"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "UZeDkWF3RZU"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "lyH7ar7keLU"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Lqv4mEHhSUQ"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "cI8n0zDdffQ"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "1eww5zGDBlc"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Aw21zosQbzM"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "t4RhDfbSksA"}
+{"ts": "2026-12-17T09:14:29Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "1mAU0DmyQKI"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "KDvT6LmYzCc"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "wA4aw5aFs7U"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "YEb8pMsv-0E"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Vdt4_v2_Lcs"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "hkulJLAYY3w"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "pEoec1-MwyA"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "CCMZCKjs504"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Xtz4m117EgE"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "6OrWWUozn0g"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "dWiAQfYGk7o"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "BWWZKFqLGa0"}
+{"ts": "2026-12-17T09:14:30Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ilWsMtpbZfM"}
+{"ts": "2026-12-17T09:14:31Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "yPVF6WLBdlA"}
+{"ts": "2026-12-17T09:14:31Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "chJUlV7fBVs"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "1dscU8x65W0"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "_zIB7Z-EFb8"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "0ajwD5ESick"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "SASU19_8kEc"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "8-iL4VGiEa8"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Xod7HFIb8mw"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "OdCSHegWz6M"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "6aYiW56gPec"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Hown_Aqspno"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "QSK_r1FwT88"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "2_3KpTpTjMI"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ReIPpTh5WR0"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "rMRlACK-g0Y"}
+{"ts": "2026-12-17T09:14:32Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "BSVEOmzjUGI"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "w7Xkzyta9KI"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "1DgLeq-ZhPE"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "eR0jW9qrwFo"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "B2Y4_5lxItw"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "W5QV84b5ldw"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "J_uxpJTBWT8"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "trmRvhECdnw"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Jmq1HKr7Cnc"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "jTOddvBlj_8"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "lCKw-p99nXM"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "aoObN0kD87U"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "HmrcTjne7KU"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "f-mPvwPZYRA"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Qgt5DxdC24U"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ROkTJiGxowg"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "EZvJ1aiJiRY"}
+{"ts": "2026-12-17T09:14:33Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "tTn7-Q3va04"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "BCda5-9EDn0"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "DudTgvSdZyA"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "JU5QYfqHR9s"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "EFvp01IR6WI"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "G1IJR5DcvjU"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "uAvQ98mxOqw"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "0-A-ndFl3_s"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "rVDtMby1bVY"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "DcmY6Wc6XiI"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "0eKWsEdoFm0"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "8JdetJ01IlU"}
+{"ts": "2026-12-17T09:14:34Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "F0eczbOrywI"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ZJz3-3qVVMI"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "svlLFLlXU1k"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "S6bepKIyGY8"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "yIp684xRqWI"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "LHmRJ725jvY"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "DfMGqU5m8Kw"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "_H11AzUQCrc"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "VOxC83_tkF0"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "PYQC7gRfXok"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "D_MLnPvbYkU"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "3T-huzHyyOE"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "GRzeojKOk94"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "oh9epbZkC1A"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "biCUPd7zs84"}
+{"ts": "2026-12-17T09:14:35Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "GQy_3NrYyyQ"}
+{"ts": "2026-12-17T09:14:36Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "SxxgGRrSaoc"}
+{"ts": "2026-12-17T09:14:36Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "AySaZqjeLhs"}
+{"ts": "2026-12-17T09:14:36Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "gx71Ct90iZY"}
+{"ts": "2026-12-17T09:14:36Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "WMKtZmck7u8"}
+{"ts": "2026-12-17T09:14:36Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "_ErrZkEYlDY"}
+{"ts": "2026-12-17T09:14:36Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "JKIEhvH4lRA"}
+{"ts": "2026-12-17T09:14:36Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "luOedV6ot0s"}
+{"ts": "2026-12-17T09:14:36Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "iqUly_0GLYk"}
+{"ts": "2026-12-17T09:14:36Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "IkKHft76GL8"}
+{"ts": "2026-12-17T09:14:36Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "OD7D2SoRwnI"}
+{"ts": "2026-12-17T09:14:36Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "vBcQxJfu1Y8"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "FjwTXnkLMsw"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Up7eE56q8sQ"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "11KQ1_5yy_8"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Okls4Xcv78Q"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "iGi0DAIMF58"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "4o3dYXEJqC4"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "-yQwHJh52Kg"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "7ruV3aupLcg"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "wsz9cSF_gJc"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "LvzweaO6RRQ"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "JFCxQ8-3WWI"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Bblxy91tIfU"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "D4dnbZfjV8E"}
+{"ts": "2026-12-17T09:14:37Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "R3Zf0HwoFHs"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "PXJlFZhEoKw"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "x5ECQgXAkbI"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Z3nICBvd3vs"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "MMiwjNZYCBQ"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "kHQISWIRqvQ"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "xDko6n01n6w"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "SrAV9w8O3_E"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "CRMVEQfaaNc"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "w7DSAE2gw5A"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "6hx-iXaJJ28"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "xaH-SGhK7vM"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "yk7YKNcSGtc"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "xQLGVtxpDig"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Pu488EE0Q4I"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "kJBy3-3znV8"}
+{"ts": "2026-12-17T09:14:38Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "7PtEEcGu_Gk"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "8NTQ7Sbz41Q"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "dFiPyuMtHbs"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "XAgL6z8ASvE"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "h3GCUQIXSyU"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "YNDDMCKLGqA"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Xz0enbqnK5g"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "hipGeU-G1F8"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "jWFIGj95tgk"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "geGrSZu65ok"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "oWSaSTsLV7o"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "jYYtdKfQ1xw"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "omOTl8QVoNc"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "u82kT_ZFGUg"}
+{"ts": "2026-12-17T09:14:39Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "y4gcMXXr3Xg"}
+{"ts": "2026-12-17T09:14:40Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "DRR6nq_TUqA"}
+{"ts": "2026-12-17T09:14:40Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "CQAsSV5Lh8s"}
+{"ts": "2026-12-17T09:14:40Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "kHepwLt7ikM"}
+{"ts": "2026-12-17T09:14:40Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "br2ANQ4aPjg"}
+{"ts": "2026-12-17T09:14:40Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Nd_rmzBOlSQ"}
+{"ts": "2026-12-17T09:14:40Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "FtkaWC_8tAM"}
+{"ts": "2026-12-17T09:14:40Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "j1AoAE-sYQQ"}
+{"ts": "2026-12-17T09:14:40Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "pUmFnottaFg"}
+{"ts": "2026-12-17T09:14:41Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "uBvJKG_zVo0"}
+{"ts": "2026-12-17T09:14:43Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "PhLFl_bqRyM"}
+{"ts": "2026-12-17T09:14:43Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "kT1wepGQvHM"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "8PlhgS39eXU"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "BeU4emuR2fs"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "4ifoo32aDI4"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "2oX_yjzKHTQ"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "e95GKzIuRCU"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "KwTc8ko0jvo"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "S5sHR8iJkbI"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "dASTSavX50M"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "q_H4JWIE60c"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "EK5Gib6zeOc"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "PVgkPnM5uWI"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "fGFSOouQ1_Y"}
+{"ts": "2026-12-17T09:14:44Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "o-v7oVfGXZI"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ar0T0X8BDfo"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ovM5tf-3mkM"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "fnXm6P1Xoko"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Flgomys1wT8"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "fAWAwJXesYg"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "berRQ0Oet2E"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "8Z4B7EkYDOw"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "AlexAKt_DRo"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "mGGFbObWzJk"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "r7hxK1NYtig"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "WK1wbNzEhjc"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "vXaISv-_Okw"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "GeH7IeTBviQ"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "QXn_lSUUQMY"}
+{"ts": "2026-12-17T09:14:45Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "DDDXVkgkCHI"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Uas4vYdIC9M"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "2q67dhUMCCw"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "jBCAhogi4WA"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "tyWPtpMzypM"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "fk6BdhUk_K4"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "uBO_9CzByM8"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Ms5444jZ_50"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "a32BkGnPDyY"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "pN6ktLVrGlo"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "gHCFlSQ-m6M"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "cUXSgDWqr7g"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "KRRluAASSco"}
+{"ts": "2026-12-17T09:14:46Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "MLhEI1Am-S8"}
+{"ts": "2026-12-17T09:14:47Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "QOTAFnrSEBo"}
+{"ts": "2026-12-17T09:14:47Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "JBWTORh7K5g"}
+{"ts": "2026-12-17T09:14:47Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "NiD9Q8_j4T0"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "LAg3uExDhzI"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "1RTmoRCov6Y"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "zOC7WqQWoxU"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "YadgbqUDcsk"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "q2PLiagzAuo"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "76Vt7B7aYFU"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "PF-ony5Lua0"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "JP_3d4UFyB0"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "nmQqL7sAi90"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "gJjJMo6skxw"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Me98o2Pc0cs"}
+{"ts": "2026-12-17T09:14:48Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "G5dFlbFM660"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Dxj5BsLdVCA"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "jrhEIx8jnVc"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "wSo2Al5kPqE"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "rArtx5RbAbE"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ELCSW3G_9ts"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "dz9cYzrqbx8"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "xq_y-oiIXuk"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "weZXLzPPTVo"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "krUHDLX1lQY"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "6uNVMBmxiO8"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "hYy8Vh2bQig"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "GBDVAoSdwYs"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "3gVodXQRbOQ"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "paNRqmR8JB8"}
+{"ts": "2026-12-17T09:14:49Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "zk5D8Zzde8A"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "AVi6dDr6olk"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "_nJutwUwZMs"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "97MwS-YFhMo"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "VPjslyP_MtA"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "C6V4vyA32r4"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "pXj_3A128H8"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "TksOIQr6qwE"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "k70mS9lr6-o"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "gD8abggp54U"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "SNq_DOrcAdI"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "6ziheTyezBU"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "9CzpcMtuWG0"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "XeuQ37wLuY8"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "bm5NZ6pvJzE"}
+{"ts": "2026-12-17T09:14:50Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "hWhCLo0eSqs"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "dmRg0RhgzkE"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "qKFtnmDjW2M"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "vAKX8VQhT6Y"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "doR57lPTN0E"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "bRnMHAr_6ck"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "BVlxnqER-io"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "A8MTnqAs0ZM"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "FH3lhCXXRN8"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "CTMWJ1J8mHg"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "H98VySQhUXA"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "nTM69BgEcmo"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "NxcQi-GnxXE"}
+{"ts": "2026-12-17T09:14:51Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "Y2hu6rwJ1Lk"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ln6shsGQX5Q"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "972A7Ul-_AY"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "qwtojwdAgN0"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "G-Vsy8GX0bk"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "hCHUa0N8f6k"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "jkEGvmyF0gI"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "05bas_9VMHk"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "xFSnNr2wBu4"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "yaQhrKbcC9E"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "CLdVinKZzYk"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "VAuViGUhgY8"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "uXWa8-vOd74"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "zwbnzEa-Oxc"}
+{"ts": "2026-12-17T09:14:52Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "SDaw6uBGp5I"}
+{"ts": "2026-12-17T09:14:53Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "SnskwtmB5Ms"}
+{"ts": "2026-12-17T09:14:53Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "ZXJ2nOpdkd4"}
+{"ts": "2026-12-17T09:14:53Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "z9IGAHkJ88w"}
+{"ts": "2026-12-17T09:14:53Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "MHaOM9NQV9I"}
+{"ts": "2026-12-17T09:14:53Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "uP61H475Oss"}
+{"ts": "2026-12-17T09:14:53Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "SbGFV63XwJ4"}
+{"ts": "2026-12-17T09:14:53Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "9AadV-kktZ8"}
+{"ts": "2026-12-17T09:14:53Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "-1nND-RYlh0"}
+{"ts": "2026-12-17T09:14:53Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "c_3VpGzJdFQ"}
+{"ts": "2026-12-17T09:14:53Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "wX_aXw2K6wU"}
+{"ts": "2026-12-17T09:14:53Z", "provider": "youtube", "action": "videos.list", "units": 1, "unit": "quota", "run": "50017895463", "video": "4GyFyex-aGU"}
+{"ts": "2026-12-17T09:14:57Z", "provider": "gemini", "action": "call:관점_종합", "units": 4772, "unit": "token", "run": "50017895463", "model": "gemini-3.1-flash-lite", "in_tokens": 4047, "out_tokens": 725}
