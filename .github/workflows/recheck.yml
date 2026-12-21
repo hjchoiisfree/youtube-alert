@@ -23,7 +23,7 @@ jobs:
       - name: 재검증 실행
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python cleanup_secondary.py
+        run: python rebuild_perspective.py
       - name: 저장
         run: |
           git config user.name "github-actions"
@@ -31,6 +31,7 @@ jobs:
           git add -A archive
           git add -A archive_removed 2>/dev/null || true
           git add verdicts.json 2>/dev/null || true
+          git add 관점_종합.md 관점_종합_backup.md 2>/dev/null || true
           git add state/ docs/ 2>/dev/null || true
           git diff --cached --quiet && echo "변경 없음" && exit 0
           git commit -m "오탐 재검증: 미출연 노트 정리"
