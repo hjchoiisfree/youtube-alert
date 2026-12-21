@@ -23,7 +23,7 @@ jobs:
       - name: 재검증 실행
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python list_channels.py
+        run: python cleanup_secondary.py
       - name: 저장
         run: |
           git config user.name "github-actions"
