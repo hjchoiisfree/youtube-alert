@@ -17,12 +17,12 @@ for k in ("YOUTUBE_API_KEY", "TELEGRAM_TOKEN", "TELEGRAM_CHAT_ID"):
     os.environ.setdefault(k, "unused")
 import checker
 
-TARGET_CHANNEL = "온로드인사이트"           # 공백 무시하고 비교
-CONFIRMED_BAD = {                            # 사용자가 확인한 오탐
+TARGET_CHANNEL = ""   # 빈 값 = 아카이브의 모든 노트를 재검증
+CONFIRMED_BAD = {
     "N7XXP3QCkjg", "J0hBZ9Z-iEw", "jFfyg4eiqjA", "L_JY0YWNjrU",
     "vbMpus11mrU", "sW1oiXRrTqY", "pWvYv9DbkRs", "EAm5pzPdpDg",
+    "SHghe65VQMo",   # 12.15 온로드 인사이트 (김선형의 헤세드경제)
 }
-
 norm = lambda s: re.sub(r"\s+", "", s or "")
 
 
