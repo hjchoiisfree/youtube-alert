@@ -32,6 +32,7 @@ KEYWORD = "이선엽"
 
 # 표기 흔들림·오타 대응. 실제로 채널 설명란에 '이선혁'으로 잘못 적힌 사례가 있었다.
 # 새 오타를 발견하면 여기에 추가한다.
+# ※ 제목 자동 통과에는 쓰지 않는다. '이선혁'은 실존하는 다른 사람일 수 있다.
 KEYWORD_VARIANTS = ["이선엽", "이선혁", "이 선엽", "이선 엽"]
 
 # 자동 학습된 출연 채널 목록 (git에 커밋되어 실행 간 유지된다)
@@ -48,6 +49,7 @@ AUDIT_FILE = "last_audit.txt"
 # 출연검증 결과 캐시 (git 커밋되어 실행 간 유지)
 # 같은 영상을 매 실행마다 Gemini에 다시 묻는 낭비를 막는다.
 # 이것이 없으면 800건 규모에서 rate limit이 반드시 터진다.
+# 키 형식: "<videoId>" = 설명란 단계 판정, "t:<videoId>" = 자막 단계 판정
 VERDICT_FILE = "verdicts.json"
 # 미출연 판정의 유효기간. 오판이 영구 박제되는 것을 막는다.
 # True 판정은 만료시키지 않는다 (한 번 출연이면 계속 출연이다).
@@ -59,6 +61,8 @@ TRANSCRIPT_MAX_RETRIES = 3   # 하루 1회 실행이므로 사실상 3일간 재
 # 요약 실패(모델 과부하)는 대개 몇 분~몇 시간이면 풀린다.
 # 실행이 하루 2~3회이므로 4회면 하루 반 정도 재시도하는 셈이다.
 SUMMARY_MAX_RETRIES = 4
+# 자막 기반 출연 확인이 API 오류로 실패했을 때의 재시도 횟수
+VERIFY_MAX_RETRIES = 3
 
 # 놓침 점검 주기(일)와 조회 범위(일)
 AUDIT_INTERVAL_DAYS = 7
@@ -667,6 +671,9 @@ def verify_appearance_with_gemini(title, description):
     None을 True로 바꾸지 말 것. 예전에는 오류 시 True를 반환했는데,
     rate limit이 걸리면 모든 영상이 통과해 필터가 무력화됐다.
     보류로 두면 이번 실행에서 발송하지 않고 다음 실행에서 다시 시도한다.
+
+    ※ 이 단계는 '놓치지 않기'가 목적이라 관대하게 둔다.
+       정확도는 자막을 받은 뒤 verify_speaker_in_transcript가 책임진다.
     """
     prompt = (
         "당신은 YouTube 영상 필터입니다. 아래 영상에 증권 애널리스트 '이선엽' 대표가 "
@@ -703,18 +710,94 @@ def verify_appearance_with_gemini(title, description):
     return None
 
 
+# 자동 자막은 이름을 잘못 받아 적는 경우가 많아 힌트를 넓게 잡는다.
+# 판정용이 아니라 'Gemini에게 보여줄 구간'을 고르는 용도다.
+TRANSCRIPT_NAME_HINTS = KEYWORD_VARIANTS + ["이성엽", "이선협", "이선업", "AFW", "에이에프"]
+
+
+def _name_windows(text, radius=250, max_hits=5):
+    """이름 힌트가 등장한 지점 앞뒤 구간을 뽑는다."""
+    pat = re.compile("|".join(map(re.escape, TRANSCRIPT_NAME_HINTS)))
+    out, last_end = [], -1
+    for m in pat.finditer(text):
+        if m.start() < last_end:
+            continue
+        s, e = max(0, m.start() - radius), m.end() + radius
+        out.append(text[s:e])
+        last_end = e
+        if len(out) >= max_hits:
+            break
+    return out
+
+
+def verify_speaker_in_transcript(title, transcript):
+    """자막으로 이선엽이 '직접 말하는 출연자'인지 최종 확인한다.
+
+    반환: "YES" / "NO" / "UNSURE" / None(호출 실패·형식 이탈 → 재시도)
+
+    앞단 필터(제목·설명란)는 '이름이 적혀 있는가'만 본다. 실제로 말하는지는
+    자막으로만 알 수 있다. 이 단계가 없으면 이름만 언급된 영상이나
+    설명란 고정 문구에 이름이 있는 영상의 다른 출연자 발언이
+    '이선엽의 관점'으로 요약되어 관점_종합까지 오염된다.
+    (실제 사례: 2026-12 온로드 인사이트 다수 오탐)
+    """
+    head = transcript[:5000]                 # 게스트 소개는 보통 도입부에 있다
+    windows = _name_windows(transcript[5000:])
+    later = "\n…\n".join(windows) if windows else "(이후 구간에는 이름 언급 없음)"
+
+    prompt = (
+        "아래는 YouTube 영상의 자동 자막입니다. 화자 표시는 없습니다.\n"
+        "증권 전문가 '이선엽'(AFW파트너스 대표)이 이 영상에서 **직접 말하는 출연자**인지 판단하세요.\n\n"
+        "YES:\n"
+        "- 진행자가 이선엽을 게스트로 소개하거나 '이선엽 대표님'이라 부르며 질문한다\n"
+        "- 본인이 '이선엽입니다' 식으로 자기소개한다\n"
+        "NO:\n"
+        "- 다른 사람이 게스트로 소개되고, 이선엽은 '이선엽 대표가 말했듯' 처럼 제3자로 인용·언급만 된다\n"
+        "- 이선엽의 이름이 전혀 나오지 않고 다른 출연자만 소개된다\n"
+        "UNSURE:\n"
+        "- 위 어느 쪽으로도 근거가 부족하다\n\n"
+        "자동 자막이라 이름이 '이성엽', '이선협' 등으로 잘못 적혀 있을 수 있습니다.\n"
+        "제목은 참고만 하고, 판단은 자막 내용으로 하세요.\n\n"
+        f"[제목] {title}\n\n"
+        f"[자막 도입부]\n{head}\n\n"
+        f"[이후 구간 중 이름 언급 부분]\n{later}\n\n"
+        "첫 줄에 YES / NO / UNSURE 중 하나만, 둘째 줄에 근거 한 문장."
+    )
+    text, err = call_gemini(prompt, tag="자막출연확인", timeout=60)
+    if err or not text:
+        print(f"[자막출연확인 보류] {title[:40]} ({err})")
+        return None
+
+    lines = text.strip().split("\n")
+    first = lines[0].strip().strip("*`. ").upper()
+    why = lines[1].strip() if len(lines) > 1 else ""
+    for ans in ("YES", "NO", "UNSURE"):
+        if first.startswith(ans):
+            print(f"[자막출연확인] {title[:40]} → {ans} / {why[:60]}")
+            return ans
+
+    print(f"[자막출연확인 보류] {title[:40]} (형식 이탈: {first[:20]})")
+    return None
+
+
 def matches_keyword(title, snippet_desc, vid_id, desc_is_full=False,
                     channel_id="", channel_name=""):
     """제목 → 설명란 순으로 키워드를 검사한다.
     반환: (통과 여부, 사유코드)
-      title          - 제목에서 발견 (확실)
-      gemini-ok      - 설명란에서 발견 + Gemini가 출연 인정
-      gemini-no      - 설명란에서 발견했으나 Gemini가 미출연 판정
-      gemini-cached  - 캐시된 미출연 판정 (API 호출 없음)
-      gemini-pending - 판정 불가. 이번엔 보류하고 다음 실행에서 재시도
-      no-keyword     - 제목·설명란 어디에도 없음
+      title            - 제목에서 정확한 이름 발견
+      gemini-ok        - 설명란에서 발견 + Gemini가 출연 인정
+      gemini-cached-ok - 캐시된 출연 판정 (API 호출 없음)
+      gemini-no        - 설명란에서 발견했으나 Gemini가 미출연 판정
+      gemini-cached    - 캐시된 미출연 판정 (API 호출 없음)
+      gemini-pending   - 판정 불가. 이번엔 보류하고 다음 실행에서 재시도
+      boilerplate      - 광고·상용구 줄에만 이름이 있음
+      no-keyword       - 제목·설명란 어디에도 없음
+
+    ※ 여기서 통과해도 최종 확정이 아니다. process_video에서 자막으로 한 번 더 확인한다.
     """
-    if _has_keyword(title):
+    # 제목 자동 통과는 정확한 이름만. '이선혁'은 실존하는 다른 사람일 수 있다.
+    # 변형 이름만 있는 제목은 아래 설명란 경로(Gemini 판정)로 넘긴다.
+    if KEYWORD in (title or ""):
         return True, "title"
 
     # 이미 판정이 끝난 영상은 다시 묻지 않는다 (429 예방의 핵심)
@@ -732,7 +815,7 @@ def matches_keyword(title, snippet_desc, vid_id, desc_is_full=False,
         # 링크 목록인지 출연자 소개인지 문맥 판단이 어려움 → 전체를 가져온다)
         description = get_full_description(vid_id) or snippet_desc
 
-    if not _has_keyword(description):
+    if not (_has_keyword(description) or _has_keyword(title)):
         return False, "no-keyword"
 
     # 광고 상용구에만 이름이 있으면 Gemini를 부르지 않는다.
@@ -761,8 +844,8 @@ def matches_keyword(title, snippet_desc, vid_id, desc_is_full=False,
 def bump_transcript_retry(vid_id, kind="transcript"):
     """실패 횟수를 1 올리고 현재 횟수를 반환한다.
 
-    kind로 실패 종류를 구분한다(transcript / summary).
-    요약 실패도 같은 원장을 쓰되 키를 분리해, 자막은 됐는데 요약만
+    kind로 실패 종류를 구분한다(transcript / summary / verify).
+    같은 원장을 쓰되 키를 분리해, 자막은 됐는데 요약만
     실패한 경우가 자막 재시도 횟수를 갉아먹지 않게 한다.
     """
     key = vid_id if kind == "transcript" else f"{kind}:{vid_id}"
@@ -1064,7 +1147,7 @@ def format_date(published_at):
 
     '17:00' 형태로 쓰면 안 된다. 텔레그램은 메시지에 유튜브 링크가 있을 때
     본문의 HH:MM 패턴을 영상 타임스탬프 링크로 자동 변환한다.
-    그래서 발행 시각이 '17분 지점으로 이동' 링크로 둔갑 단다.
+    그래서 발행 시각이 '17분 지점으로 이동' 링크로 둔갑한다.
     콜론을 쓰지 않으면 이 자동 변환이 걸리지 않는다.
     """
     dt = datetime.strptime(published_at, "%Y-%m-%dT%H:%M:%SZ")
@@ -1441,15 +1524,19 @@ def process_video(item, seen, stats):
             log_rejection(reason, title, vid_id, channel)
         return
 
-    # 출연이 확인된 시점에 바로 학습한다.
-    # 성공 경로 끝에 두면 길이·자막 필터에 걸릴 때마다 학습 기회를 잃는다.
-    learn_channel(channel_id, channel)
+    # ※ 채널 학습(learn_channel)은 여기서 하지 않는다.
+    #   앞단 통과는 '이름이 적혀 있다'는 뜻일 뿐이라, 여기서 학습하면
+    #   오탐 영상의 채널까지 등록되어 오탐이 스스로 늘어난다.
+    #   자막으로 출연이 확인된 뒤에 학습한다.
 
     # 길이 조회는 videos.list 1회. 초와 표시문자열을 함께 받는다.
     dur_sec, duration_str = get_duration_info(vid_id)
 
     # 10분 미만 영상(숏폼 등)은 요약하지 않고 건너뜀
     if 0 <= dur_sec < MIN_DURATION_SEC:
+        # 짧은 영상은 자막 확인을 하지 않으므로, 제목에 이름이 있을 때만 학습한다
+        if reason == "title":
+            learn_channel(channel_id, channel)
         print(f"[SKIP-길이] {title} ({dur_sec}초 < 10분)")
         stats.skipped.append(("short", title, vid_id))
         log_rejection("short", title, vid_id, channel)
@@ -1489,11 +1576,46 @@ def process_video(item, seen, stats):
         save_seen_id(vid_id)
         return
 
+    # ── 자막 기반 최종 출연 확인 ─────────────────────────
+    # 앞단(제목·설명란)은 놓치지 않기 위해 관대하게, 여기서는 실제 발화 근거로 엄격하게.
+    # 같은 채널 안에서도 출연 회차와 미출연 회차를 영상 단위로 구분한다.
+    cached_t = load_verdicts().get(f"t:{vid_id}")
+    if cached_t is not None:
+        t_result = "YES" if cached_t else "NO"
+    else:
+        t_result = verify_speaker_in_transcript(title, transcript)
+        if t_result is None:
+            tries = bump_transcript_retry(vid_id, kind="verify")
+            if tries < VERIFY_MAX_RETRIES:
+                stats.pending.append(
+                    (title, vid_id, f"자막 출연확인 재시도 {tries}/{VERIFY_MAX_RETRIES}")
+                )
+                print(f"[자막확인대기] {title} ({tries}/{VERIFY_MAX_RETRIES})")
+                return
+            t_result = "UNSURE"   # 재시도 소진: 버리지 않고 경고를 달아 보낸다
+        if t_result in ("YES", "NO"):
+            save_verdict(f"t:{vid_id}", t_result == "YES")
+
+    if t_result == "NO":
+        save_verdict(vid_id, False)   # 설명란 단계의 영구 True 캐시를 뒤집는다
+        print(f"[SKIP-자막확인:NO] {title} (앞단 판정: {reason})")
+        stats.skipped.append(("transcript-no", title, vid_id))
+        log_rejection(f"transcript-no/{reason}", title, vid_id, channel)
+        # 오판(놓침)을 바로 알아챌 수 있게 짧게 알린다
+        send_telegram(f"🚫 *자막상 미출연으로 제외*\n{title}\n{channel}\n{url}")
+        save_seen_id(vid_id)
+        return
+
+    unconfirmed = (t_result == "UNSURE")
+    if not unconfirmed:
+        learn_channel(channel_id, channel)
+
     summary = summarize_with_gemini(title, transcript)
 
     # 요약 실패는 대개 모델 과부하(일시적)다. seen에 넣지 않고 보류하면
-    # 다음 실행에서 자동으로 재시도된다. 자막은 이미 확보됐으므로
-    # Supadata 크레딧이 추가로 들지 않는다.
+    # 다음 실행에서 자동으로 재시도된다.
+    # ※ 다음 실행에서 자막을 다시 받으므로 Supadata 크레딧은 재시도마다 다시 든다.
+    #   (자막 출연확인은 verdicts.json의 't:' 캐시로 재호출하지 않는다)
     if not summary:
         tries = bump_transcript_retry(vid_id, kind="summary")
         if tries < SUMMARY_MAX_RETRIES:
@@ -1515,21 +1637,33 @@ def process_video(item, seen, stats):
 
     tags = extract_topics(title, transcript)
 
+    # 판정 경로를 노트와 알림에 남긴다. 오탐이 생기면 어느 단계 문제인지 바로 보인다.
+    header_lines = []
+    if unconfirmed:
+        header_lines.append("⚠️ 출연 미확인 — 자막에서 이선엽 출연을 확인하지 못함")
+    header_lines.append(f"🔎 판정 경로: {reason} → 자막 확인: {t_result}")
+    header = "\n".join(header_lines)
+
     # 아카이브에 노트 저장 (누적)
     save_archive(vid_id, title, channel, date_str, duration_str,
-                 summary, transcript, tags, True)
+                 "\n".join(f"> {l}" for l in header_lines) + "\n\n" + summary,
+                 transcript, tags, True)
 
     # 개별 영상 요약 메시지 발송
     tag_line = " ".join(f"#{t}" for t in tags) if tags else ""
     send_telegram(
         f"🎬 *이선엽 대표* 새 영상 · 노트 추가됨\n\n"
         f"*{title}*\n채널: {channel}\n"
-        f"📅 {date_str}  ⏱ {duration_str}\n{tag_line}\n\n"
+        f"📅 {date_str}  ⏱ {duration_str}\n{tag_line}\n{header}\n\n"
         f"{clip(to_telegram(summary))}\n\n"
         f"_※ AI 생성 참고 정보이며 투자 조언이 아닙니다._\n{url}"
     )
 
-    stats.new_items.append((title, date_str, tags, summary))
+    # 출연 미확인 건은 관점_종합에 넣지 않는다 (오염 방지)
+    if unconfirmed:
+        stats.skipped.append(("출연미확인(발송함)", title, vid_id))
+    else:
+        stats.new_items.append((title, date_str, tags, summary))
     save_seen_id(vid_id)
     print(f"[NEW] {title}")
 
