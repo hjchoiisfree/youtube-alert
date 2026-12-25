@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24T13:13:07Z",
+  "generated_at": "2026-12-25T09:15:45Z",
   "month": "2026-12",
   "supadata": {
     "plan": "Free (100/mo)",
-    "used": 46,
+    "used": 50,
     "max": 100,
-    "ledger_used": 1895.0,
+    "ledger_used": 1897.0,
     "live": true,
-    "burn_per_day": 1.95,
-    "projected_month": 60.6,
-    "days_until_empty": 27.6
+    "burn_per_day": 2.05,
+    "projected_month": 63.6,
+    "days_until_empty": 24.4
   },
   "youtube": {
-    "today_units": 2097,
+    "today_units": 1055,
     "daily_quota": 10000,
-    "month_units": 53355,
+    "month_units": 54410,
     "resets": "매일 태평양시 자정 (한국시간 오후 4~5시)"
   },
   "llm": [
@@ -22,17 +22,17 @@
       "key": "gemini/gemini-3.1-flash-lite",
       "provider": "gemini",
       "model": "gemini-3.1-flash-lite",
-      "calls": 516,
-      "in_tokens": 1539751,
-      "out_tokens": 68579,
-      "cost_usd": 0.4878
+      "calls": 520,
+      "in_tokens": 1553098,
+      "out_tokens": 70268,
+      "cost_usd": 0.4937
     }
   ],
   "daily": [
     {
       "date": "2026-11-24",
-      "youtube": 2430.0,
-      "gemini": 4018.0
+      "youtube": 1009.0,
+      "gemini": 0.0
     },
     {
       "date": "2026-11-25",
@@ -199,7 +199,13 @@
       "youtube": 2097.0,
       "supadata": 119.0,
       "gemini": 25817.0
+    },
+    {
+      "date": "2026-12-25",
+      "youtube": 1055.0,
+      "supadata": 2.0,
+      "gemini": 15036.0
     }
   ],
-  "videos_this_month": 6989
+  "videos_this_month": 7140
 }
